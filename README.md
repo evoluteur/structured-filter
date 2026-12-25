@@ -458,7 +458,7 @@ Dark theme ("ui-darkness"):
 A version of structured-filter for [Bootstrap](http://getbootstrap.com/) and [Backbone.js](http://backbonejs.org/) is available as part of [Evolutility-UI-jQuery](http://evoluteur.github.io/evolutility-ui-jquery/index.html)
 set of [generic views](http://evoluteur.github.io/evolutility-ui-jquery/doc/views.html) for CRUD (Create, Read, Update, Delete) and more.
 
-A re-write for React in under construction at [Structured-Filter-React](https://github.com/evoluteur/structured-filter-react).
+A React version is available at [Structured-Filter-React](https://github.com/evoluteur/structured-filter-react).
 
 Check out my other jQuery UI wdget [ColorPicker](https://evoluteur.github.io/colorpicker/).
 
